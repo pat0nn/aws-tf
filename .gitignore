@@ -1,0 +1,26 @@
+# Terraform state and backup
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+
+# Sensitive files
+kubuntu.pem
+
+# Crash log
+crash.log
+
+# Ignore editor files
+*.swp
+*.swo
+*.bak
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore plan output
+plan.out
+
